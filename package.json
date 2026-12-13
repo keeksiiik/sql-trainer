@@ -1,0 +1,13 @@
+{
+  "name": "sql-trainer",
+  "private": true,
+  "type": "module",
+  "description": "Тренажёр SQL на учебной базе game_shop (PostgreSQL в браузере через PGlite)",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3"
+  }
+}

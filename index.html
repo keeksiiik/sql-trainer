@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQL-тренажёр · game_shop</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐘</text></svg>">
+  <link rel="stylesheet" href="vendor/codemirror/codemirror.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/codemirror/codemirror.js"></script>
+  <script src="vendor/codemirror/sql.js"></script>
+  <script src="vendor/codemirror/matchbrackets.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">🐘 <span id="brand-title">SQL-тренажёр</span></a>
+    <nav>
+      <a href="#/" data-nav="home">Уроки</a>
+      <a href="#/sandbox" data-nav="sandbox">Песочница</a>
+      <a href="#/schema" data-nav="schema">Схема БД</a>
+      <a href="#/report" data-nav="report">Мои оценки</a>
+    </nav>
+    <div class="who">
+      <span id="teacher-badge" class="badge teacher" hidden>режим учителя</span>
+      <span id="student-name" class="student"></span>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="loader" class="loader" hidden><div class="spinner"></div><div id="loader-text">Запускаем PostgreSQL…</div></div>
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
