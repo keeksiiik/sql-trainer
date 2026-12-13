@@ -16,7 +16,7 @@ FROM (
     SELECT user_id, SUM(total_price) AS spent
     FROM orders
     GROUP BY user_id
-) AS t;                -- у подзапроса в FROM обязательно имя</code></pre>
+) AS t;                -- имя подзапроса: до PostgreSQL 16 обязательно, сейчас — желательно</code></pre>
 
 <h4>3. EXISTS — «есть ли хотя бы одна строка?»</h4>
 <pre><code>SELECT username
